@@ -1,0 +1,49 @@
+{
+  "predicted_sign": "مرحبا",
+  "confidence": 0.9318415522575378,
+  "label_ar": "مرحباً بك في شباك الاستقبال",
+  "label_fr": "Bienvenue à l'accueil",
+  "gloss": "WELCOME_GREETING",
+  "top_predictions": [
+    {
+      "class_id": 21,
+      "sign": "مرحبا",
+      "confidence": 0.9318415522575378,
+      "label_ar": "مرحباً بك في شباك الاستقبال",
+      "label_fr": "Bienvenue à l'accueil",
+      "gloss": "WELCOME_GREETING"
+    },
+    {
+      "class_id": 18,
+      "sign": "لا أعلم",
+      "confidence": 0.03437253087759018,
+      "label_ar": "غير متأكد / استفسار إداري",
+      "label_fr": "Je ne sais pas",
+      "gloss": "UNKNOWN"
+    },
+    {
+      "class_id": 20,
+      "sign": "محكمة",
+      "confidence": 0.007637449540197849,
+      "label_ar": "المحكمة والمصالح القضائية",
+      "label_fr": "Tribunal / Justice",
+      "gloss": "COURT_JUSTICE"
+    },
+    {
+      "class_id": 22,
+      "sign": "من فضلك",
+      "confidence": 0.007532836403697729,
+      "label_ar": "من فضلك، أحتاج مساعدة",
+      "label_fr": "S'il vous plaît",
+      "gloss": "PLEASE"
+    },
+    {
+      "class_id": 13,
+      "sign": "عمل",
+      "confidence": 0.004230209160596132,
+      "label_ar": "معاملة إدارية / ملف عمل",
+      "label_fr": "Démarche administrative / Travail",
+      "gloss": "ADMIN_WORK"
+    }
+  ]
+}
